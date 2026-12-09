@@ -1,0 +1,13 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silica-kiln-pad"
+version = "0.1.0"
+description = "Quartz sand continuous pusher kiln thermal equilibrium batch aggregation and spacer-bay isolation system"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+silica-kiln-pad = "silica_kiln_pad.cli:main"

@@ -1,0 +1,29 @@
+{
+  "kiln_line": "QZ-PUSHER-04",
+  "default_rule_version": "v1.0",
+  "slots_per_push": 12,
+  "sensor_fault_floor_c": -900.0,
+  "variance_floor": 1e-12,
+  "grad_clip_norm": 8.0,
+  "schedule_decay": 0.92,
+  "crown_drift_threshold_c": 18.5,
+  "outlier_damping_gamma": 0.35,
+  "zones": {
+    "PREHEAT_A": {
+      "target_c": 1120.0,
+      "scale_factor": 1.0
+    },
+    "SOAK_B": {
+      "target_c": 1480.0,
+      "scale_factor": 1.25
+    },
+    "EQUIL_C": {
+      "target_c": 1515.0,
+      "scale_factor": 1.4
+    },
+    "COOL_D": {
+      "target_c": 940.0,
+      "scale_factor": 0.85
+    }
+  }
+}
